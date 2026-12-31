@@ -1,0 +1,11 @@
+[package]
+name = "stoop"
+version = "0.1.0"
+edition = "2021"
+description = "One fight: aim mistakes, unchecked angles, better choices and being caught by surprise."
+repository = "https://github.com/hawk-2/stoop"
+publish = false
+
+[dependencies]
+perch = { git = "https://github.com/hawk-2/perch" }
+serde_json = "1"
